@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# The single funniest one-line excuse for being late to work:
+"""Write the entry: the single funniest one-line excuse for being late to work, as if spoken at the office door."""
 import os
 
-SENTENCE = "My alarm rang, my bed filed an appeal, and the snooze button ruled in its favour — case closed, I'm late."
+SENTENCE = "My alarm rang, my bed filed an appeal, and the snooze button ruled for the bed — case closed, so I'm late."
 
 
 def main():
